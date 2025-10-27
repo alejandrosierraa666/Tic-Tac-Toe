@@ -1,0 +1,59 @@
+:root {
+    --table-line: #333333;
+    --background: ##f5f5f5;
+    --X: #e63946;
+    --O: #457b9d;
+    --hover:#a8dadc;
+}
+
+.container{
+    max-width: 700px;
+    height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--background);
+}
+
+.boxes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.box{
+    height: 200px;
+    width: 200px;
+    box-sizing: border-box;
+    border: 2px solid var(--table-line);
+}
+
+.box:hover{
+    background-color: var(--hover);
+    cursor: pointer;
+}
+
+.letter{
+    font-size: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.txt{
+    font-size: 10rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+
+.X{
+    color: var(--X);
+}
+
+.O{
+    color: var(--O);
+}
